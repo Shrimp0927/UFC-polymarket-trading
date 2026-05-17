@@ -1,0 +1,48 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+.tox/
+*.egg-info/
+.venv/
+venv/
+env/
+
+# IDE / editor cruft
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Project data (large, regeneratable from the scrapers)
+data/ufc.sqlite
+data/ufc.sqlite-shm
+data/ufc.sqlite-wal
+data/html_cache/
+
+# Pipeline + analysis outputs (regeneratable; don't bloat history)
+data/analysis.txt
+data/*.log
+data/*.csv
+
+# Local-only / scratch shell scripts (the kept ones are run_post_backfill*.sh)
+scripts/scratch/
+scripts/*.local.sh
+
+# Sensitive material — never commit
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+secrets/
+credentials.json
+.aws/
+.gcloud/
